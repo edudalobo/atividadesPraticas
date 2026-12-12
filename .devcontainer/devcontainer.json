@@ -1,6 +1,0 @@
-{
-  "name": "Ambiente Java + MySQL",
-  "image": "https://microsoft.com",
-  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y mysql-server && sudo service mysql start && sudo mysql -e \"ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root'; FLUSH PRIVILEGES;\" && echo 'alias rodar=\"mysql -h 127.0.0.1 -u root -proot -t < BancoDeDados/ComandosSQL.sql\"' >> ~/.bashrc",
-  "postStartCommand": "sudo service mysql start"
-}
