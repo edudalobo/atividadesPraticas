@@ -1,0 +1,6 @@
+{
+  "name": "Ambiente Java e MySQL",
+  "image": "https://microsoft.com",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y mysql-server && echo 'alias rodar=\"sudo service mysql start && mysql -h 127.0.0.1 -u root -t < \"' >> ~/.bashrc",
+  "postStartCommand": "sudo service mysql start"
+}
