@@ -1,6 +1,6 @@
 {
   "name": "Ambiente MySQL",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
-  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y mysql-server && echo 'alias rodar=\"sudo service mysql start && mysql -h 127.0.0.1 -u root -t < \"' >> ~/.bashrc",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y mysql-server && sudo service mysql start && sudo mysql -e \"ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'rood'; FLUSH PRIVILEGES;\" && echo 'alias rodar=\"sudo service mysql start && mysql -h 127.0.0.1 -u root -prood -t < \"' >> ~/.bashrc",
   "postStartCommand": "sudo service mysql start"
 }
