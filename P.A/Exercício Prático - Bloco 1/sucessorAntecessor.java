@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class SucessorAntecessor {
+public class sucessorAntecessor {
   public static void main(String[] args){
     Scanner tc = new Scanner(System.in);
 
@@ -13,9 +13,9 @@ public class SucessorAntecessor {
     int sucessor = numero + 1;
 
     if(numero < 0) {
-      System.out.printf("Por favor, digite um numero positivo!");
+      System.out.println("Por favor, digite um numero positivo!");
     }else{
-      System.out.printf("Numero digitado: " + numero + "\nAntecessor: " + antecessor + "\nSucessor: " +sucessor);
+      System.out.println("Numero digitado: " + numero + "\nAntecessor: " + antecessor + "\nSucessor: " +sucessor);
     }
   }
 }

@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class MediaAprovacao {
+public class mediaAprovacao {
   public static void main(String[] args) {
     Scanner tc = new Scanner(System.in);
 
@@ -19,9 +19,9 @@ public class MediaAprovacao {
     double media = (nota1 + nota2 + nota3) / 2;
 
     if(media >= 7) {
-      System.out.print("Media " + media + ". Aluno Aprovado(a)!");
+      System.out.println("Media " + media + ". Aluno Aprovado(a)!");
     }else{
-      System.out.print("Media " + media + ". Aluno Reprovado(a)!");
+      System.out.println("Media " + media + ". Aluno Reprovado(a)!");
     } 
   }
 }

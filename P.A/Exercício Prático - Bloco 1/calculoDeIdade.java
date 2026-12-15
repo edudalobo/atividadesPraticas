@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class CalculoDeIdade {
+public class calculoDeIdade {
   public static void main(String[] args){
     Scanner tc = new Scanner(System.in);
 
