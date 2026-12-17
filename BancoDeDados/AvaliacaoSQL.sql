@@ -105,7 +105,7 @@ END $$
 
 DELIMITER ;
 
-SELECT fn_com_desconto(90.90, 0.10);
+SELECT fn_com_desconto(90.90, 10);
 
 
 
