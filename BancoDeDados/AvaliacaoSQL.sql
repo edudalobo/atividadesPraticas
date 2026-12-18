@@ -108,4 +108,24 @@ DELIMITER ;
 SELECT fn_com_desconto(90.90, 10);
 
 
+-- 7º Criação de PROCEDURE --
+
+DELIMITER $$
+
+CREATE PROCEDURE sp_atualizar_status_odem (
+  IN p_id_ordem INT,
+  IN p_novo_status VARCHAR(30)
+)
+
+BEGIN
+
+UPDATE ordem_revisao 
+SET status_ordem = p_novo_status
+WHERE id_ordem = p_id_ordem;
+
+END $$
+
+DELIMITER ;
+
+
 
